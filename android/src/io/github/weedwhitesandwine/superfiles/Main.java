@@ -683,7 +683,8 @@ public class Main extends Activity {
     private LinearLayout row() {
         LinearLayout r = new LinearLayout(this);
         r.setOrientation(LinearLayout.HORIZONTAL);
-        r.setGravity(Gravity.CENTER_VERTICAL);
+        // top, not centred: centring with the buttons' bottom margin pushed them half a margin up, out of sight
+        r.setPadding(0, dp(2), 0, 0);
         return r;
     }
 
